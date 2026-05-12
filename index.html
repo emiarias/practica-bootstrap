@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>TechConf</title>
+  </head>
+  <body class="bg-black">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-dark-subtle fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="#">TechConf</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  aria-current="page"
+                  href="#hero"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#speakers"
+                  >Speakers</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#preguntas-frecuentes"
+                  >Preguntas Frecuentes</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#registro">Registro</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- ESTUDIANTE A: Hero Section -->
+      <section id="hero" class="hero-section text-center">
+        <div class="container">
+          <h1 class="display-3 fw-bold">Congreso de Tecnología 2026</h1>
+          <p class="lead">Aprendé sobre React, Next.js y el futuro de la IA</p>
+          <a href="#registro" class="btn btn-primary btn-lg"
+            >Quiero inscribirme</a
+          >
+        </div>
+      </section>
+      <!-- Speakers (Grilla de Cards)  -->
+      <section id="speakers" class="my-4 container ">
+        <h2 class="mb-4 display-3 text-center">Nuestros Speakers</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img
+                src="https://images.pexels.com/photos/5484132/pexels-photo-5484132.jpeg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Mateo Vaccari</h5>
+                <p class="text-muted">Lead Frontend Engineer</p>
+                <p class="card-text">
+                  Especialista en arquitecturas escalables con Next.js y
+                  entusiasta del Open Source. Nos contará cómo optimizar el Core
+                  Web Vitals.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 ">
+              <img
+                src="https://images.pexels.com/photos/9391652/pexels-photo-9391652.jpeg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Valentina Rivas</h5>
+                <p class="text-muted">UX/UI Designer Senior</p>
+                <p class="card-text">
+                  Enfocada en accesibilidad y diseño centrado en el usuario.
+                  Explicará cómo la IA está transformando el proceso creativo en
+                  Figma.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img
+                src="https://images.pexels.com/photos/17594381/pexels-photo-17594381.jpeg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Julián Solórzano</h5>
+                <p class="text-muted">Fullstack Developer</p>
+                <p class="card-text">
+                  Experto en Node.js y bases de datos NoSQL. Su charla se
+                  centrará en la seguridad en APIs y el manejo de autenticación
+                  JWT.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img
+                src="https://images.pexels.com/photos/8100061/pexels-photo-8100061.jpeg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Lucia Di Marco</h5>
+                <p class="text-muted">Cloud Architecture Specialist</p>
+                <p class="card-text">
+                  Certificada en AWS y Azure. Mostrará las mejores prácticas
+                  para migrar arquitecturas monolíticas a microservicios en la
+                  nube.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img
+                src="https://images.pexels.com/photos/14868028/pexels-photo-14868028.jpeg"
+                class="card-img-top"
+                alt="..."
+              />
+              <div class="card-body">
+                <h5 class="card-title">Enzo Méndez</h5>
+                <p class="text-muted">AI Research Engineer</p>
+                <p class="card-text">
+                  Investigador en modelos de lenguaje a gran escala. Discutirá
+                  el impacto ético y técnico de los agentes autónomos en la
+                  industria.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section preguntas frecuentes -->
+      <section id="preguntas-frecuentes" class="my-4 section-preguntas">
+        <div class="container my-4">
+          <h2 class="display-3 my-4 text-center">Preguntas frecuentes</h2>
+          <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="false"
+                  aria-controls="collapseOne"
+                >
+                  ¿El evento es presencial o virtual?
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  El evento se realizará de forma híbrida. Podés asistir
+                  presencialmente a nuestra sede en Tucumán o conectarte vía
+                  streaming desde cualquier parte del mundo.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  ¿Necesito conocimientos previos para asistir?
+                </button>
+              </h2>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  ¡Para nada! Tenemos charlas nivel "Initial" para quienes están
+                  empezando en el mundo IT y sesiones "Advanced" para perfiles
+                  con más experiencia.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  ¿Se entregan certificados de asistencia?
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  Sí, todos los inscritos recibirán un certificado digital de
+                  participación avalado por nuestra academia al finalizar el
+                  ciclo de conferencias.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFour"
+                  aria-expanded="false"
+                  aria-controls="collapseFour"
+                >
+                  ¿Cuál es el costo de la entrada?
+                </button>
+              </h2>
+              <div
+                id="collapseFour"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  La entrada para la modalidad virtual es totalmente gratuita.
+                  Para la modalidad presencial, los cupos son limitados y
+                  requieren una inscripción previa por este sitio web.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFive"
+                  aria-expanded="false"
+                  aria-controls="collapseFive"
+                >
+                  ¿Habrá espacios de networking?
+                </button>
+              </h2>
+              <div
+                id="collapseFive"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  ¡Claro! Al final de cada jornada tendremos un espacio de
+                  "Coffee & Code" para charlar con los speakers y conocer a
+                  otros estudiantes y profesionales.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Formulario de registro -->
+       <section id="registro" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 text-center">
+                    <h2>Registrate al evento</h2>
+                    <form class="mt-4">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nombre completo">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Tu email">
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">Enviar Registro</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+      <footer class="bg-black text-white py-4 text-center">
+        <a href="#hero"><i class="bi bi-arrow-up-circle link-secondary fs-3"></i></a>
+        <p class="mt-4">&copy; 2026 TechConf - Tucumán, Argentina. Todos los derechos reservados.</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
